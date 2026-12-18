@@ -1,0 +1,36 @@
+{
+  "simulado": true,
+  "elasticidade_verdadeira": -1.8,
+  "n": 2080,
+  "primeira_etapa": {
+    "coef_promocao_log_preco": -0.1658770384488397,
+    "f_stat": 62.863084438395255,
+    "n": 2080
+  },
+  "estimativas": [
+    {
+      "metodo": "OLS ingênuo (log-log)",
+      "elasticidade": -1.199960864583867,
+      "ic95_inf": -1.2696340311670273,
+      "ic95_sup": -1.1302876980007068,
+      "erro_padrao": 0.03554753397100015,
+      "n": 2080
+    },
+    {
+      "metodo": "OLS com efeito fixo de produto",
+      "elasticidade": -0.1692951220935314,
+      "ic95_inf": -0.22799238807383654,
+      "ic95_sup": -0.11059785611322626,
+      "erro_padrao": 0.029947584683829156,
+      "n": 2080
+    },
+    {
+      "metodo": "IV: promoção sorteada como instrumento",
+      "elasticidade": -1.6232126416434614,
+      "ic95_inf": -1.9397278492550227,
+      "ic95_sup": -1.3066974340319,
+      "erro_padrao": 0.16148735082222515,
+      "n": 2080
+    }
+  ]
+}
