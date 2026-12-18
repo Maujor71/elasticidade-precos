@@ -1,5 +1,7 @@
 # Elasticidade-preço sem se enganar
 
+[![CI](https://github.com/Maujor71/elasticidade-precos/actions/workflows/ci.yml/badge.svg)](https://github.com/Maujor71/elasticidade-precos/actions/workflows/ci.yml)
+
 **Estudo metodológico com dado simulado e rotulado como simulado.** A elasticidade verdadeira é conhecida (−1,8), o preço responde a um choque de demanda não observado e há uma promoção sorteada. A pergunta: qual estimador recupera a elasticidade que uma decisão de preço realmente precisa?
 
 ![Estimadores contra a verdade](reports/figura_resumo.png)
